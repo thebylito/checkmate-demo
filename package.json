@@ -1,0 +1,23 @@
+{
+  "name": "checkmate-test-ex",
+  "version": "1.0.0",
+  "description": "Exemplo de projeto que consome o pacote @thebylito/checkmate",
+  "type": "module",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:examples": "npx playwright test --project=examples",
+    "show:report": "npx playwright show-report test-reports/html"
+  },
+  "dependencies": {
+    "@thebylito/checkmate": "^0.3.0",
+    "dotenv": "^17.4.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}

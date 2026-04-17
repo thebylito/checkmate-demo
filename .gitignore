@@ -1,0 +1,10 @@
+node_modules
+test-results
+test-reports
+.DS_Store
+.env*
+!.env.example
+.playwright-mcp
+TODO
+coverage
+dist
